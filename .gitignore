@@ -1,0 +1,12 @@
+# Сборка
+*.exe
+*.pdb
+*.tmp
+bin/
+obj/
+.vs/
+
+# Локальные данные
+config.json
+state.json
+*.log
